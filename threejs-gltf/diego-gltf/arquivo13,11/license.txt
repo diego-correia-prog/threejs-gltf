@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chevrolet Corvette Stingray
+* source:	https://sketchfab.com/3d-models/chevrolet-corvette-stingray-9dbce926ee86443f9ec8d7c4a1d231cd
+* author:	JUST GAME (https://sketchfab.com/JUSTGAME)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chevrolet Corvette Stingray" (https://sketchfab.com/3d-models/chevrolet-corvette-stingray-9dbce926ee86443f9ec8d7c4a1d231cd) by JUST GAME (https://sketchfab.com/JUSTGAME) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
